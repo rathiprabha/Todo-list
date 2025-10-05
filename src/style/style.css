@@ -1,0 +1,18 @@
+.Container{
+  width: 800px;
+  padding: 50px;
+  margin: 0 auto;
+}
+
+.itembox{
+  display: flex;
+  gap: 10px;
+}
+
+#additem {    
+  width: 70%;
+  padding: 10px;
+  font-size: 16px;  
+}
+
+
