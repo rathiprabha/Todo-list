@@ -5,12 +5,11 @@
 }
 
 .itembox{
-  display: flex;
+  display: block;
   gap: 10px;
 }
 
 #additem {    
-  width: 70%;
   padding: 10px;
   font-size: 16px;  
 }
